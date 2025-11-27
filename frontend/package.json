@@ -28,8 +28,8 @@
     "zustand": "^5.0.8"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -55,4 +55,3 @@
     "tailwindcss": "^3.4.17"
   }
 }
-### The file above is frontend/package.json
